@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Phone Accel Graph</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <main class="app">
+    <section class="top">
+      <div>
+        <h1>Phone Accel Graph</h1>
+        <p>갤럭시 폰 가속도계 실시간 그래프</p>
+      </div>
+      <div id="status" class="status">대기</div>
+    </section>
+
+    <section class="cards">
+      <div class="card">
+        <span>X</span>
+        <strong id="xVal">0.000</strong>
+      </div>
+      <div class="card">
+        <span>Y</span>
+        <strong id="yVal">0.000</strong>
+      </div>
+      <div class="card">
+        <span>Z</span>
+        <strong id="zVal">0.000</strong>
+      </div>
+      <div class="card">
+        <span>합성</span>
+        <strong id="mVal">0.000</strong>
+      </div>
+    </section>
+
+    <section class="panel">
+      <canvas id="accelChart"></canvas>
+    </section>
+
+    <section class="controls">
+      <button id="startBtn">시작</button>
+      <button id="stopBtn">정지</button>
+      <button id="clearBtn">초기화</button>
+      <button id="csvBtn">CSV 저장</button>
+    </section>
+
+    <section class="note">
+      <b>단위:</b> m/s² · <b>권장:</b> 갤럭시 Chrome에서 HTTPS 주소로 실행
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
